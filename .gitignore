@@ -1,0 +1,7 @@
+# Competition kit — downloaded reference material, never part of the entry.
+best-flight-game-20261126-0057-kit/
+# Local build output (main.ts writes here when testing).
+out/
+# OS / editor noise.
+.DS_Store
+Thumbs.db

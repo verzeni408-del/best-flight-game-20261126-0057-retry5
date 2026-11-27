@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sky Courier — Ring Run</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0b1c2c; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #wrap { position: relative; width: min(100vw, 177.78vh); aspect-ratio: 16 / 9; }
+  canvas { display: block; width: 100%; height: 100%; background: #79b4dd; }
+  #hint {
+    position: absolute; left: 50%; transform: translateX(-50%); bottom: 6px; color: rgba(255,255,255,.75);
+    font: 11px/1.4 system-ui, sans-serif; text-shadow: 0 1px 2px rgba(0,0,0,.6);
+    pointer-events: none; user-select: none; white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint">Sky Courier — Ring Run &nbsp;·&nbsp; W/S throttle · Arrows fly · P pause · R restart · M mute</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
